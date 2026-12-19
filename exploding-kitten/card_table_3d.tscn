@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://uw0byy4wv4yo"]
+
+[ext_resource type="Script" uid="uid://dmipbjo61qvxp" path="res://card_table_3d.gd" id="1_h3hyp"]
+
+[node name="CardTable3D" type="Node3D" unique_id=834285224]
+script = ExtResource("1_h3hyp")
+
+[node name="CardZone3D" type="Node" parent="." unique_id=124293295]
+
+[node name="CardNode3D" type="Node" parent="CardZone3D" unique_id=1573871187]
+
+[node name="CardNode3D2" type="Node" parent="CardZone3D" unique_id=642321791]
